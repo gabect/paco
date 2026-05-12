@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paco Goldfish</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <section class="intro-card" aria-labelledby="game-title">
+      <p class="eyebrow">Local virtual aquarium</p>
+      <h1 id="game-title">Paco Goldfish</h1>
+      <p class="intro-text">Care for Paco every real-world day so this chubby-cheeked goldfish stays healthy, recovers when sick, and grows slowly over time.</p>
+    </section>
+
+    <section class="aquarium-card" aria-label="Paco's aquarium">
+      <div class="tank" id="tank">
+        <div class="water-shimmer"></div>
+        <div class="bubble bubble-one"></div>
+        <div class="bubble bubble-two"></div>
+        <div class="bubble bubble-three"></div>
+        <div class="bubble bubble-four"></div>
+
+        <div class="fish-wrap" id="fishWrap" aria-label="Paco the goldfish">
+          <div class="fish" id="pacoFish">
+            <div class="tail"></div>
+            <div class="fin top-fin"></div>
+            <div class="fin bottom-fin"></div>
+            <div class="body">
+              <div class="scale scale-one"></div>
+              <div class="scale scale-two"></div>
+              <div class="scale scale-three"></div>
+              <div class="cheek"></div>
+              <div class="eye"></div>
+              <div class="mouth"></div>
+            </div>
+          </div>
+          <span class="name-tag">Paco</span>
+        </div>
+
+        <div class="gravel"></div>
+        <div class="plant plant-left"><span></span><span></span><span></span></div>
+        <div class="plant plant-right"><span></span><span></span><span></span></div>
+      </div>
+    </section>
+
+    <section class="care-panel" aria-label="Care controls and Paco's status">
+      <div class="message-box" id="messageBox" role="status" aria-live="polite">Welcome to Paco's aquarium!</div>
+
+      <div class="stats-grid" id="statsGrid">
+        <article><span>Size</span><strong id="sizeStat">40 px</strong></article>
+        <article><span>Health</span><strong id="healthStat">100%</strong></article>
+        <article><span>Hunger</span><strong id="hungerStat">Ready to eat</strong></article>
+        <article><span>Mood</span><strong id="moodStat">Happy</strong></article>
+        <article><span>Care State</span><strong id="careStateStat">Healthy</strong></article>
+        <article><span>Recovery</span><strong id="recoveryStat">Not needed</strong></article>
+      </div>
+
+      <div class="button-row">
+        <button id="feedButton" type="button">🐠 Feed Paco</button>
+        <button id="cleanButton" type="button">🧽 Clean Tank</button>
+        <button id="medicineButton" type="button">💊 Give Medicine</button>
+        <button id="checkButton" type="button">🩺 Check Health</button>
+        <button id="resetButton" type="button" class="danger">🔄 Reset Game</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
